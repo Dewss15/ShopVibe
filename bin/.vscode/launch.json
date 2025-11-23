@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run ShopVibe",
+            "request": "launch",
+            "mainClass": "Main",
+            "vmArgs": "--module-path C:\\javafx-sdk-21\\javafx-sdk-21.0.9\\lib --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "Debug ShopVibe",
+            "request": "launch",
+            "mainClass": "Main",
+            "vmArgs": "--module-path C:\\javafx-sdk-21\\javafx-sdk-21.0.9\\lib --add-modules javafx.controls,javafx.fxml",
+            "console": "internalConsole"
+        }
+    ]
+}

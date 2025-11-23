@@ -1,0 +1,23 @@
+{
+    "java.project.referencedLibraries": [
+        "C:\\javafx-sdk-21\\javafx-sdk-21.0.9\\lib\\**\\*.jar"
+    ],
+    "java.debug.settings.vmArgs": "--module-path C:\\javafx-sdk-21\\javafx-sdk-21.0.9\\lib --add-modules javafx.controls,javafx.fxml",
+    "java.project.outputPath": "bin",
+    "java.project.sourcePaths": [
+        ""
+    ],
+    "files.exclude": {
+        "**/*.class": true,
+        "bin/": true
+    },
+    "css.validate": false,
+    "css.lint.vendorPrefix": "ignore",
+    "css.lint.unknownAtRules": "ignore",
+    "css.lint.unknownProperties": "ignore",
+
+    "git.openRepositoryInParentFolders": "never",
+    "git.ignoreLimitWarning": true
+}
+
+

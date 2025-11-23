@@ -1,0 +1,170 @@
+/**
+ * MODAL DIALOG USAGE GUIDE
+ * ========================
+ * 
+ * The ModalDialog class provides a premium glassmorphism modal dialog
+ * that matches the ShopVibe dark-neon theme.
+ * 
+ * FEATURES:
+ * - Glassmorphism background with blur effect
+ * - Neon blue border glow (#3498ff)
+ * - Smooth animations (fade-in, scale-in, slide-up)
+ * - Compact size (420px max width)
+ * - Rounded corners (25px)
+ * - Pure white text with shadows
+ * - Does NOT dim the background
+ * 
+ * USAGE EXAMPLE 1: Success Message (ReceiptScreen)
+ * -------------------------------------------------
+ * 
+ * // In ReceiptScreen.java:
+ * private void showSuccessModal() {
+ *     ModalDialog modal = ModalDialog.create(
+ *         "Order Placed Successfully!",
+ *         "Thank you for shopping with ShopVibe",
+ *         "Continue",
+ *         null // No action on close
+ *     );
+ *     
+ *     // Small delay for smooth appearance
+ *     PauseTransition delay = new PauseTransition(Duration.millis(300));
+ *     delay.setOnFinished(e -> modal.show(root));
+ *     delay.play();
+ * }
+ * 
+ * 
+ * USAGE EXAMPLE 2: Confirmation Dialog
+ * -------------------------------------
+ * 
+ * // For deletion confirmation:
+ * ModalDialog confirmModal = ModalDialog.create(
+ *     "Delete Item?",
+ *     "This action cannot be undone",
+ *     "Delete",
+ *     () -> {
+ *         // Execute delete action
+ *         CartManager.getInstance().removeFromCart(product);
+ *     }
+ * );
+ * confirmModal.show(parentStackPane);
+ * 
+ * 
+ * USAGE EXAMPLE 3: Error Message
+ * -------------------------------
+ * 
+ * // Show error to user:
+ * ModalDialog errorModal = ModalDialog.create(
+ *     "Payment Failed",
+ *     "Please check your payment details and try again",
+ *     "OK",
+ *     null
+ * );
+ * errorModal.show(root);
+ * 
+ * 
+ * USAGE EXAMPLE 4: Info Message
+ * ------------------------------
+ * 
+ * // Show information:
+ * ModalDialog infoModal = ModalDialog.create(
+ *     "Welcome to ShopVibe!",
+ *     "Browse our collection and enjoy shopping",
+ *     "Get Started",
+ *     () -> navigateToProductList()
+ * );
+ * infoModal.show(root);
+ * 
+ * 
+ * REQUIREMENTS:
+ * -------------
+ * 
+ * 1. Your screen's root MUST be a StackPane (not VBox):
+ * 
+ *    // CORRECT:
+ *    private StackPane root;
+ *    root = new StackPane();
+ *    VBox content = new VBox();
+ *    root.getChildren().add(content);
+ * 
+ *    // WRONG:
+ *    private VBox root; // Cannot show overlay
+ * 
+ * 2. CSS classes must be defined in both shopvibe-dark.css and shopvibe-light.css:
+ *    - .neon-modal
+ *    - .modal-title
+ *    - .modal-subtitle
+ *    - .modal-button
+ * 
+ * 3. Import required classes:
+ *    import javafx.animation.PauseTransition;
+ *    import javafx.util.Duration;
+ * 
+ * 
+ * ANIMATION DETAILS:
+ * ------------------
+ * 
+ * Show Animation (300ms):
+ * - Fade: 0% → 100% opacity
+ * - Scale: 0.94 → 1.00
+ * - Slide: +10px → 0px (upward motion)
+ * - Easing: EASE_OUT
+ * 
+ * Close Animation (250ms):
+ * - Fade: 100% → 0% opacity
+ * - Scale: 1.00 → 0.94
+ * - Slide: 0px → +10px (downward motion)
+ * - Easing: EASE_IN
+ * 
+ * 
+ * STYLING CUSTOMIZATION:
+ * ----------------------
+ * 
+ * To change the modal appearance, edit the CSS:
+ * 
+ * // In shopvibe-dark.css:
+ * .neon-modal {
+ *     -fx-background-color: rgba(20, 20, 40, 0.85);  // Glassmorphism
+ *     -fx-background-radius: 25px;                    // Rounded corners
+ *     -fx-border-color: rgba(52, 152, 255, 0.6);     // Neon blue glow
+ *     -fx-border-width: 1.5px;
+ *     -fx-border-radius: 25px;
+ *     -fx-effect: dropshadow(...);                    // Outer glow
+ *     -fx-padding: 30px;
+ * }
+ * 
+ * .modal-title {
+ *     -fx-font-size: 28px;                            // Large title
+ *     -fx-font-weight: 700;
+ *     -fx-text-fill: white;                           // Pure white
+ *     -fx-effect: dropshadow(...);                    // Text shadow
+ * }
+ * 
+ * .modal-subtitle {
+ *     -fx-font-size: 16px;                            // Smaller subtitle
+ *     -fx-font-weight: 400;
+ *     -fx-text-fill: rgba(255, 255, 255, 0.85);      // Softer white
+ * }
+ * 
+ * 
+ * BEST PRACTICES:
+ * ---------------
+ * 
+ * 1. Keep title text concise (3-7 words)
+ * 2. Use subtitle for additional context
+ * 3. Use clear button text ("OK", "Continue", "Delete", etc.)
+ * 4. Provide onClose callback for actions
+ * 5. Add small delay before showing for smooth appearance
+ * 6. Modal auto-removes itself from parent on close
+ * 
+ * 
+ * CURRENT INTEGRATION:
+ * --------------------
+ * 
+ * ✅ ReceiptScreen: Shows success modal after order placement
+ * ✅ CSS: Styled in both dark and light themes
+ * ✅ Animations: Smooth fade/scale/slide effects
+ * ✅ Design: Glassmorphism with neon blue glow
+ * ✅ Size: Compact 420px width, auto height
+ * ✅ Background: Transparent, no dimming
+ * 
+ */

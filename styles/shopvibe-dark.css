@@ -1,0 +1,1045 @@
+/* 🎨 ShopVibe - Premium Gen-Z Dark Theme */
+/* Gradient Aesthetic with Glassmorphism */
+
+/* ===== ROOT & CONTAINERS ===== */
+.root {
+    -fx-font-family: "Segoe UI", "SF Pro Display", "Arial", sans-serif;
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #0F0C29 0%, #302B63 50%, #24243E 100%);
+}
+
+.scene-container {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #0F0C29 0%, #302B63 50%, #24243E 100%);
+}
+
+/* ===== INDEX/LANDING PAGE ===== */
+.index-background {
+    -fx-background-color: transparent;
+}
+
+/* Large Title with Gradient */
+.index-title-large {
+    -fx-font-size: 180px;
+    -fx-font-weight: 900;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.85), 40, 0.6, 0, 4),
+                dropshadow(gaussian, rgba(240, 147, 251, 0.6), 15, 0.8, 0, 0);
+}
+
+/* Tagline */
+.index-tagline {
+    -fx-font-size: 32px;
+    -fx-font-weight: 500;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.85), 35, 0.6, 0, 3),
+                dropshadow(gaussian, rgba(240, 147, 251, 0.6), 12, 0.8, 0, 0);
+}
+
+/* Primary Button */
+.index-button-primary {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #667EEA 0%, #764BA2 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 14px;
+    -fx-padding: 18px 50px;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 25, 0.4, 0, 4);
+    -fx-cursor: hand;
+}
+
+.index-button-primary:hover {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #764BA2 0%, #F093FB 100%);
+    -fx-effect: dropshadow(gaussian, rgba(240, 147, 251, 0.8), 30, 0.5, 0, 6);
+}
+
+/* Secondary Button */
+.index-button-secondary {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 14px;
+    -fx-padding: 18px 50px;
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-width: 2px;
+    -fx-border-radius: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 20, 0, 0, 4);
+    -fx-cursor: hand;
+}
+
+.index-button-secondary:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-border-color: rgba(255, 255, 255, 0.6);
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.4), 25, 0.4, 0, 4);
+}
+
+.index-overlay {
+    -fx-background-color: rgba(15, 12, 41, 0.75);
+}
+
+.index-title {
+    -fx-font-size: 72px;
+    -fx-font-weight: 900;
+    -fx-text-fill: linear-gradient(from 0% 50% to 100% 50%, #667EEA 0%, #764BA2 50%, #F093FB 100%);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 20, 0, 0, 4);
+}
+
+.index-subtitle {
+    -fx-font-size: 24px;
+    -fx-font-weight: 300;
+    -fx-text-fill: #E0E7FF;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0, 0, 2);
+}
+
+.index-button {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #667EEA 0%, #764BA2 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 16px;
+    -fx-padding: 20px 60px;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.5), 25, 0, 0, 8);
+}
+
+.index-button:hover {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #764BA2 0%, #F093FB 100%);
+    -fx-effect: dropshadow(gaussian, rgba(240, 147, 251, 0.7), 30, 0, 0, 10);
+}
+
+/* ===== TYPOGRAPHY ===== */
+.title-hero, .title {
+    -fx-font-size: 56px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #E0E7FF;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.5), 15, 0, 0, 3);
+}
+
+.title-gradient {
+    -fx-font-size: 48px;
+    -fx-font-weight: 800;
+    -fx-text-fill: linear-gradient(from 0% 50% to 100% 50%, #667EEA 0%, #764BA2 100%);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 18, 0, 0, 4);
+}
+
+.subtitle-text, .subtitle {
+    -fx-font-size: 20px;
+    -fx-font-weight: 400;
+    -fx-text-fill: #A5B4FC;
+}
+
+.section-header, .header {
+    -fx-font-size: 36px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #E0E7FF;
+}
+
+.body-text, .label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #C7D2FE;
+}
+
+/* ===== GLASSMORPHIC CARDS ===== */
+.glass-card {
+    -fx-background-color: rgba(48, 43, 99, 0.6);
+    -fx-background-radius: 24px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 25, 0, 0, 8);
+    -fx-padding: 40px;
+    -fx-border-color: rgba(102, 126, 234, 0.3);
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 24px;
+}
+
+.glass-card:hover {
+    -fx-border-color: rgba(102, 126, 234, 0.6);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.4), 30, 0, 0, 10);
+}
+
+.card {
+    -fx-background-color: rgba(36, 36, 62, 0.8);
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 20, 0, 0, 6);
+    -fx-padding: 30px;
+    -fx-border-color: rgba(118, 75, 162, 0.25);
+    -fx-border-width: 1px;
+    -fx-border-radius: 20px;
+}
+
+/* ===== INPUT FIELDS ===== */
+.modern-field, .text-field {
+    -fx-background-color: rgba(48, 43, 99, 0.5);
+    -fx-background-radius: 14px;
+    -fx-border-color: rgba(102, 126, 234, 0.4);
+    -fx-border-width: 2px;
+    -fx-border-radius: 14px;
+    -fx-padding: 18px 24px;
+    -fx-font-size: 16px;
+    -fx-text-fill: #E0E7FF;
+    -fx-prompt-text-fill: #A5B4FC;
+}
+
+.modern-field:focused, .text-field:focused {
+    -fx-background-color: rgba(48, 43, 99, 0.7);
+    -fx-border-color: #667EEA;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 20, 0, 0, 0);
+}
+
+.text-area {
+    -fx-background-color: rgba(48, 43, 99, 0.5);
+    -fx-background-radius: 14px;
+    -fx-border-color: rgba(102, 126, 234, 0.4);
+    -fx-border-width: 2px;
+    -fx-border-radius: 14px;
+    -fx-padding: 18px 24px;
+    -fx-font-size: 16px;
+    -fx-text-fill: #E0E7FF;
+    -fx-control-inner-background: rgba(48, 43, 99, 0.5);
+}
+
+.text-area:focused {
+    -fx-border-color: #667EEA;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 20, 0, 0, 0);
+}
+
+.text-area .content {
+    -fx-background-color: rgba(48, 43, 99, 0.5);
+}
+
+/* ===== PREMIUM BUTTONS ===== */
+.button, .button-primary {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #667EEA 0%, #764BA2 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 17px;
+    -fx-font-weight: 700;
+    -fx-background-radius: 14px;
+    -fx-padding: 18px 48px;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 22, 0, 0, 6);
+}
+
+.button-primary:hover, .button:hover {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #764BA2 0%, #F093FB 100%);
+    -fx-effect: dropshadow(gaussian, rgba(240, 147, 251, 0.8), 28, 0, 0, 8);
+}
+
+.button-primary:pressed, .button:pressed {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #5A67D8 0%, #6B46C1 100%);
+}
+
+.cart-button, .checkout-button {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #667EEA 0%, #764BA2 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+    -fx-background-radius: 16px;
+    -fx-padding: 20px 56px;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.7), 25, 0, 0, 8);
+}
+
+.cart-button:hover, .checkout-button:hover {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #764BA2 0%, #F093FB 100%);
+    -fx-effect: dropshadow(gaussian, rgba(240, 147, 251, 0.9), 30, 0, 0, 10);
+}
+
+/* ===== SECONDARY BUTTONS ===== */
+.button-secondary {
+    -fx-background-color: transparent;
+    -fx-text-fill: #667EEA;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 14px;
+    -fx-padding: 16px 40px;
+    -fx-border-color: #667EEA;
+    -fx-border-width: 2px;
+    -fx-border-radius: 14px;
+}
+
+.button-secondary:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.2);
+    -fx-border-color: #764BA2;
+    -fx-text-fill: #764BA2;
+    -fx-effect: dropshadow(gaussian, rgba(118, 75, 162, 0.5), 20, 0, 0, 6);
+}
+
+.button-outlined {
+    -fx-background-color: transparent;
+    -fx-text-fill: #E0E7FF;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 14px;
+    -fx-padding: 14px 36px;
+    -fx-border-color: rgba(224, 231, 255, 0.4);
+    -fx-border-width: 2px;
+    -fx-border-radius: 14px;
+}
+
+.button-outlined:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.15);
+    -fx-border-color: #667EEA;
+    -fx-text-fill: #667EEA;
+}
+
+/* ===== PRODUCT CARDS ===== */
+.product-card {
+    -fx-background-color: rgba(36, 36, 62, 0.8);
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 20, 0, 0, 6);
+    -fx-padding: 22px;
+    -fx-border-color: rgba(102, 126, 234, 0.3);
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 20px;
+}
+
+.product-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 32, 0, 0, 12);
+    -fx-border-color: #667EEA;
+}
+
+.product-grid-container {
+    -fx-background-color: transparent;
+    -fx-padding: 30px;
+    -fx-hgap: 28;
+    -fx-vgap: 28;
+}
+
+.product-image-container {
+    -fx-background-color: rgba(48, 43, 99, 0.4);
+    -fx-background-radius: 16px;
+    -fx-padding: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 12, 0, 0, 4);
+    -fx-border-color: rgba(118, 75, 162, 0.2);
+    -fx-border-width: 1px;
+    -fx-border-radius: 16px;
+}
+
+.product-name {
+    -fx-font-size: 20px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #E0E7FF;
+}
+
+.product-description {
+    -fx-font-size: 15px;
+    -fx-text-fill: #A5B4FC;
+}
+
+.product-price {
+    -fx-font-size: 26px;
+    -fx-font-weight: 800;
+    -fx-text-fill: linear-gradient(from 0% 50% to 100% 50%, #667EEA 0%, #764BA2 100%);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.5), 10, 0, 0, 2);
+}
+
+/* ===== NAVIGATION CARDS ===== */
+.nav-card {
+    -fx-background-color: rgba(48, 43, 99, 0.7);
+    -fx-background-radius: 28px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 25, 0, 0, 10);
+    -fx-padding: 70px;
+    -fx-border-color: rgba(102, 126, 234, 0.4);
+    -fx-border-width: 2px;
+    -fx-border-radius: 28px;
+}
+
+.nav-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.7), 38, 0, 0, 16);
+    -fx-border-color: #667EEA;
+}
+
+/* ===== TABLE STYLING ===== */
+.table-view {
+    -fx-background-color: rgba(36, 36, 62, 0.8);
+    -fx-background-radius: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 20, 0, 0, 6);
+    -fx-border-color: rgba(102, 126, 234, 0.3);
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+}
+
+.table-view .column-header {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #667EEA 0%, #764BA2 100%);
+    -fx-text-fill: white;
+    -fx-font-weight: 700;
+    -fx-font-size: 16px;
+    -fx-padding: 20px;
+    -fx-border-color: transparent;
+}
+
+.table-view .table-cell, .table-column {
+    -fx-text-fill: #E0E7FF;
+    -fx-font-size: 15px;
+    -fx-padding: 18px;
+    -fx-background-color: transparent;
+}
+
+.table-row-cell {
+    -fx-background-color: rgba(36, 36, 62, 0.5);
+    -fx-background-radius: 10px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: rgba(48, 43, 99, 0.3);
+}
+
+.table-row-cell:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.2);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.4), 14, 0, 0, 3);
+}
+
+.table-row-cell:selected {
+    -fx-background-color: rgba(118, 75, 162, 0.4);
+    -fx-effect: dropshadow(gaussian, rgba(118, 75, 162, 0.6), 16, 0, 0, 4);
+}
+
+/* ===== SCROLLBAR ===== */
+.scroll-bar, .scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #667EEA 0%, #764BA2 100%);
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.4), 10, 0, 0, 2);
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #764BA2 0%, #F093FB 100%);
+    -fx-effect: dropshadow(gaussian, rgba(240, 147, 251, 0.6), 14, 0, 0, 4);
+}
+
+.scroll-bar .track {
+    -fx-background-color: rgba(48, 43, 99, 0.3);
+    -fx-background-radius: 14px;
+}
+
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-pane {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* ===== LABELS & TEXT ===== */
+.price-label {
+    -fx-font-size: 36px;
+    -fx-font-weight: 800;
+    -fx-text-fill: linear-gradient(from 0% 50% to 100% 50%, #667EEA 0%, #764BA2 100%);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 12, 0, 0, 3);
+}
+
+.error-text {
+    -fx-text-fill: #FCA5A5;
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+}
+
+.success-text {
+    -fx-text-fill: #86EFAC;
+    -fx-font-size: 24px;
+    -fx-font-weight: 700;
+    -fx-effect: dropshadow(gaussian, rgba(134, 239, 172, 0.5), 12, 0, 0, 3);
+}
+
+/* ===== SEPARATOR ===== */
+.separator {
+    -fx-background-color: rgba(118, 75, 162, 0.4);
+    -fx-effect: dropshadow(gaussian, rgba(118, 75, 162, 0.3), 8, 0, 0, 2);
+}
+
+/* ===== THEME TOGGLE ===== */
+.theme-toggle {
+    -fx-background-color: rgba(102, 126, 234, 0.25);
+    -fx-background-radius: 30px;
+    -fx-padding: 14px 28px;
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #E0E7FF;
+    -fx-border-color: rgba(102, 126, 234, 0.4);
+    -fx-border-width: 2px;
+    -fx-border-radius: 30px;
+}
+
+.theme-toggle:hover {
+    -fx-background-color: rgba(118, 75, 162, 0.3);
+    -fx-border-color: #764BA2;
+    -fx-text-fill: #F093FB;
+}
+
+/* ===== ICON BUTTON ===== */
+.icon-button {
+    -fx-background-color: rgba(36, 36, 62, 0.8);
+    -fx-background-radius: 14px;
+    -fx-padding: 16px;
+    -fx-font-size: 22px;
+    -fx-border-color: rgba(102, 126, 234, 0.3);
+    -fx-border-width: 2px;
+    -fx-border-radius: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 12, 0, 0, 4);
+}
+
+.icon-button:hover {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #667EEA 0%, #764BA2 100%);
+    -fx-border-color: #764BA2;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 18, 0, 0, 6);
+}
+
+/* ===== CONTAINERS ===== */
+.vbox, .hbox {
+    -fx-background-color: transparent;
+}
+
+
+/* Typography Hierarchy - Premium Gen-Z */
+.title-hero, .title {
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3B82F6;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.4), 12, 0, 0, 2);
+}
+
+.subtitle-text, .subtitle {
+    -fx-font-size: 18px;
+    -fx-text-fill: #BFC3C9;
+}
+
+.section-header, .header {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E5E7EB;
+}
+
+.body-text, .label {
+    -fx-font-size: 15px;
+    -fx-text-fill: #E5E7EB;
+}
+
+/* Premium Card Designs */
+.glass-card {
+    -fx-background-color: #2A2D32;
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 20, 0, 0, 6);
+    -fx-padding: 32px;
+    -fx-border-color: #3B82F680;
+    -fx-border-width: 1px;
+    -fx-border-radius: 20px;
+    -fx-background-insets: 0;
+}
+
+.glass-card:hover {
+    -fx-border-color: #3B82F6;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.35), 25, 0, 0, 8);
+}
+
+.card {
+    -fx-background-color: #2A2D32;
+    -fx-background-radius: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 18, 0, 0, 5);
+    -fx-padding: 24px;
+    -fx-border-color: #8B5CF640;
+    -fx-border-width: 1px;
+    -fx-border-radius: 16px;
+}
+
+/* Premium Input Fields - Electric Blue Glow */
+.modern-field, .text-field {
+    -fx-background-color: #2A2D32;
+    -fx-background-radius: 12px;
+    -fx-border-color: #3B82F680;
+    -fx-border-width: 2px;
+    -fx-border-radius: 12px;
+    -fx-padding: 16px 20px;
+    -fx-font-size: 15px;
+    -fx-text-fill: #E5E7EB;
+    -fx-prompt-text-fill: #BFC3C9;
+}
+
+.modern-field:focused, .text-field:focused {
+    -fx-background-color: #2A2D32;
+    -fx-border-color: #3B82F6;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.6), 20, 0, 0, 0);
+}
+
+.text-area {
+    -fx-background-color: #2A2D32;
+    -fx-background-radius: 12px;
+    -fx-border-color: #3B82F680;
+    -fx-border-width: 2px;
+    -fx-border-radius: 12px;
+    -fx-padding: 16px 20px;
+    -fx-font-size: 15px;
+    -fx-text-fill: #E5E7EB;
+    -fx-control-inner-background: #2A2D32;
+}
+
+.text-area:focused {
+    -fx-border-color: #3B82F6;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.6), 20, 0, 0, 0);
+}
+
+.text-area .content {
+    -fx-background-color: #2A2D32;
+}
+
+/* Premium Buttons - Electric Blue */
+.button, .button-primary {
+    -fx-background-color: #3B82F6;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-padding: 16px 40px;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.5), 20, 0, 0, 6);
+}
+
+.button-primary:hover, .button:hover {
+    -fx-background-color: #8B5CF6;
+    -fx-effect: dropshadow(gaussian, rgba(139, 92, 246, 0.7), 25, 0, 0, 8);
+}
+
+.button-primary:pressed, .button:pressed {
+    -fx-background-color: #2563EB;
+}
+
+.cart-button, .checkout-button {
+    -fx-background-color: #3B82F6;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 14px;
+    -fx-padding: 18px 48px;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.6), 22, 0, 0, 8);
+}
+
+.cart-button:hover, .checkout-button:hover {
+    -fx-background-color: #8B5CF6;
+    -fx-effect: dropshadow(gaussian, rgba(139, 92, 246, 0.8), 28, 0, 0, 10);
+}
+
+/* Secondary & Outlined Buttons */
+.button-secondary {
+    -fx-background-color: transparent;
+    -fx-text-fill: #3B82F6;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-padding: 14px 32px;
+    -fx-border-color: #3B82F6;
+    -fx-border-width: 2px;
+    -fx-border-radius: 12px;
+}
+
+.button-secondary:hover {
+    -fx-background-color: #3B82F630;
+    -fx-border-color: #8B5CF6;
+    -fx-text-fill: #8B5CF6;
+    -fx-effect: dropshadow(gaussian, rgba(139, 92, 246, 0.4), 18, 0, 0, 5);
+}
+
+.button-outlined {
+    -fx-background-color: transparent;
+    -fx-text-fill: #E5E7EB;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-padding: 12px 28px;
+    -fx-border-color: #E5E7EB80;
+    -fx-border-width: 2px;
+    -fx-border-radius: 12px;
+}
+
+.button-outlined:hover {
+    -fx-background-color: #3B82F620;
+    -fx-border-color: #3B82F6;
+    -fx-text-fill: #3B82F6;
+}
+
+/* Premium Product Cards - Gen-Z Aesthetic */
+.product-card {
+    -fx-background-color: #2A2D32;
+    -fx-background-radius: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 18, 0, 0, 6);
+    -fx-padding: 20px;
+    -fx-border-color: #3B82F640;
+    -fx-border-width: 2px;
+    -fx-border-radius: 18px;
+}
+
+.product-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.5), 30, 0, 0, 12);
+    -fx-border-color: #3B82F6;
+}
+
+.product-grid-container {
+    -fx-background-color: transparent;
+    -fx-padding: 28px;
+    -fx-hgap: 24;
+    -fx-vgap: 24;
+}
+
+/* Product Image Container - Premium Styling */
+.product-image-container {
+    -fx-background-color: #1A1C1E;
+    -fx-background-radius: 14px;
+    -fx-padding: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 12, 0, 0, 3);
+    -fx-border-color: #8B5CF630;
+    -fx-border-width: 1px;
+    -fx-border-radius: 14px;
+}
+
+/* Premium Navigation Cards - Glassmorphic */
+.nav-card {
+    -fx-background-color: #2A2D32;
+    -fx-background-radius: 24px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 20, 0, 0, 8);
+    -fx-padding: 60px;
+    -fx-border-color: #3B82F680;
+    -fx-border-width: 2px;
+    -fx-border-radius: 24px;
+}
+
+.nav-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.6), 35, 0, 0, 15);
+    -fx-border-color: #3B82F6;
+}
+
+/* Premium Table Styling */
+.table-view {
+    -fx-background-color: #2A2D32;
+    -fx-background-radius: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 18, 0, 0, 6);
+    -fx-border-color: #3B82F640;
+    -fx-border-width: 1px;
+    -fx-border-radius: 16px;
+}
+
+.table-view .column-header {
+    -fx-background-color: #3B82F6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-padding: 18px;
+    -fx-border-color: transparent;
+}
+
+.table-view .table-cell, .table-column {
+    -fx-text-fill: #E5E7EB;
+    -fx-font-size: 15px;
+    -fx-padding: 16px;
+    -fx-background-color: transparent;
+}
+
+.table-row-cell {
+    -fx-background-color: #2A2D32;
+    -fx-background-radius: 8px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #3B82F610;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #3B82F630;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.3), 12, 0, 0, 2);
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #8B5CF680;
+    -fx-effect: dropshadow(gaussian, rgba(139, 92, 246, 0.5), 15, 0, 0, 3);
+}
+
+/* Premium Scrollbar - Electric Blue */
+.scroll-bar, .scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #3B82F6;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.5), 10, 0, 0, 2);
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #8B5CF6;
+    -fx-effect: dropshadow(gaussian, rgba(139, 92, 246, 0.7), 12, 0, 0, 3);
+}
+
+.scroll-bar .track {
+    -fx-background-color: #2A2D3280;
+    -fx-background-radius: 12px;
+}
+
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-pane {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Premium Labels */
+.price-label {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3B82F6;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.5), 10, 0, 0, 2);
+}
+
+.product-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3B82F6;
+}
+
+.product-description {
+    -fx-font-size: 14px;
+    -fx-text-fill: #BFC3C9;
+}
+
+.product-price {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3B82F6;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.4), 8, 0, 0, 2);
+}
+
+/* Status Messages */
+.error-text {
+    -fx-text-fill: #F59E0B;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.success-text {
+    -fx-text-fill: #22C55E;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(34, 197, 94, 0.5), 10, 0, 0, 2);
+}
+
+/* Separator */
+.separator {
+    -fx-background-color: #8B5CF680;
+    -fx-effect: dropshadow(gaussian, rgba(139, 92, 246, 0.3), 8, 0, 0, 1);
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    -fx-background-color: #3B82F630;
+    -fx-background-radius: 28px;
+    -fx-padding: 12px 24px;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3B82F6;
+    -fx-border-color: #3B82F680;
+    -fx-border-width: 2px;
+    -fx-border-radius: 28px;
+    -fx-cursor: hand;
+}
+
+.theme-toggle:hover {
+    -fx-background-color: #8B5CF630;
+    -fx-border-color: #8B5CF6;
+    -fx-text-fill: #8B5CF6;
+}
+
+/* Logout Button */
+.logout-button {
+    -fx-background-color: rgba(239, 68, 68, 0.15);
+    -fx-background-radius: 28px;
+    -fx-padding: 12px 24px;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #EF4444;
+    -fx-border-color: rgba(239, 68, 68, 0.5);
+    -fx-border-width: 2px;
+    -fx-border-radius: 28px;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-background-color: rgba(239, 68, 68, 0.25);
+    -fx-border-color: #EF4444;
+    -fx-text-fill: #FF6B6B;
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.4), 15, 0, 0, 3);
+}
+
+/* Icon Button */
+.icon-button {
+    -fx-background-color: #2A2D32;
+    -fx-background-radius: 12px;
+    -fx-padding: 14px;
+    -fx-font-size: 20px;
+    -fx-border-color: #3B82F680;
+    -fx-border-width: 2px;
+    -fx-border-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 3);
+}
+
+.icon-button:hover {
+    -fx-background-color: #3B82F6;
+    -fx-border-color: #8B5CF6;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.6), 18, 0, 0, 5);
+}
+
+/* Containers */
+.vbox, .hbox {
+    -fx-background-color: transparent;
+}
+
+/* ===== TOAST NOTIFICATIONS ===== */
+.toast-container {
+    -fx-background-color: rgba(59, 130, 246, 0.15);
+    -fx-background-radius: 16px;
+    -fx-border-color: rgba(59, 130, 246, 0.5);
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 16px;
+    -fx-padding: 16px 24px;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.6), 25, 0.3, 0, 0);
+}
+
+.toast-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-text-fill: white;
+}
+
+.toast-icon {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3B82F6;
+}
+
+/* ===== INDEX PAGE BACKGROUND OVERLAY ===== */
+.index-bg-overlay {
+    -fx-fill: linear-gradient(from 0% 0% to 0% 100%, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.65));
+}
+
+/* ===== FROSTED GLASS PANEL ===== */
+.frosted-panel {
+    -fx-background-color: rgba(15, 12, 41, 0.4);
+    -fx-background-radius: 24px;
+    -fx-border-color: rgba(102, 126, 234, 0.3);
+    -fx-border-width: 1px;
+    -fx-border-radius: 24px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 30, 0, 0, 10);
+}
+
+/* ===== SLOGAN TEXT ===== */
+.index-slogan {
+    -fx-font-size: 40px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #E0E7FF;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 12, 0, 0, 2);
+}
+
+/* ===== MODAL DIALOG - GLASSMORPHISM ===== */
+.neon-modal {
+    -fx-background-color: rgba(20, 20, 40, 0.85);
+    -fx-background-radius: 25px;
+    -fx-border-color: rgba(52, 152, 255, 0.6);
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 25px;
+    -fx-effect: dropshadow(gaussian, rgba(52, 152, 255, 0.5), 30, 0.4, 0, 0);
+    -fx-padding: 30px;
+}
+
+.modal-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 700;
+    -fx-text-fill: white;
+    -fx-text-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 8, 0.3, 0, 2);
+}
+
+.modal-subtitle {
+    -fx-font-size: 16px;
+    -fx-font-weight: 400;
+    -fx-text-fill: rgba(255, 255, 255, 0.85);
+    -fx-text-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 4, 0.2, 0, 1);
+}
+
+.modal-button {
+    -fx-cursor: hand;
+}
+
+.modal-button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(52, 152, 255, 0.8), 20, 0.5, 0, 0);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+/* ===== SCROLL PANE - SEAMLESS INTEGRATION ===== */
+.app-scroll-pane {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #0F0C29 0%, #302B63 50%, #24243E 100%);
+    -fx-background: linear-gradient(from 0% 0% to 100% 100%, #0F0C29 0%, #302B63 50%, #24243E 100%);
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.app-scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.app-scroll-pane > .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-padding: 0 4 0 0;
+}
+
+.app-scroll-pane > .scroll-bar:vertical > .track {
+    -fx-background-color: rgba(30, 30, 60, 0.3);
+    -fx-background-radius: 8px;
+    -fx-border-color: transparent;
+}
+
+.app-scroll-pane > .scroll-bar:vertical > .thumb {
+    -fx-background-color: rgba(52, 152, 255, 0.4);
+    -fx-background-radius: 8px;
+    -fx-background-insets: 2;
+}
+
+.app-scroll-pane > .scroll-bar:vertical > .thumb:hover {
+    -fx-background-color: rgba(52, 152, 255, 0.6);
+}
+
+.app-scroll-pane > .scroll-bar:vertical > .thumb:pressed {
+    -fx-background-color: rgba(52, 152, 255, 0.8);
+}
+
+.app-scroll-pane > .scroll-bar:vertical > .increment-button,
+.app-scroll-pane > .scroll-bar:vertical > .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-pref-height: 0;
+}
+
+.app-scroll-pane > .scroll-bar:vertical > .increment-arrow,
+.app-scroll-pane > .scroll-bar:vertical > .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+.app-scroll-pane > .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-pref-height: 0;
+    -fx-max-height: 0;
+}
+
+.app-scroll-pane > .corner {
+    -fx-background-color: transparent;
+}
+

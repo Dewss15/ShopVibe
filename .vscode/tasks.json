@@ -1,0 +1,34 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "compile-shopvibe",
+            "type": "shell",
+            "command": "javac",
+            "args": [
+                "--module-path",
+                "C:\\javafx-sdk-21\\javafx-sdk-21.0.9\\lib",
+                "--add-modules",
+                "javafx.controls,javafx.fxml",
+                "-d",
+                "bin",
+                "*.java"
+            ],
+            "group": "build",
+            "problemMatcher": ["$javac"],
+            "dependsOn": ["create-bin-folder", "copy-resources"]
+        },
+        {
+            "label": "create-bin-folder",
+            "type": "shell",
+            "command": "New-Item -ItemType Directory -Path bin -Force",
+            "problemMatcher": []
+        },
+        {
+            "label": "copy-resources",
+            "type": "shell",
+            "command": "Copy-Item assets -Destination bin\\assets -Recurse -Force; Copy-Item styles -Destination bin\\styles -Recurse -Force",
+            "problemMatcher": []
+        }
+    ]
+}
